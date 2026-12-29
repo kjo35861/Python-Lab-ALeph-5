@@ -7,7 +7,7 @@ docker exec wazuh-manager grep -A7 "output.elasticsearch" /etc/filebeat/filebeat
 
 docker exec wazuh-manager filebeat test output -c /etc/filebeat/filebeat.yml
 
-docker exec wazuh-indexer curl -k -u admin:SecretPassword https://localhost:9200
+docker exec wazuh-indexer curl -k -u "admin:$env:WAZUH_INDEXER_PASSWORD" https://localhost:9200
 
 docker exec wazuh-manager ps aux | Select-String "filebeat"
 
