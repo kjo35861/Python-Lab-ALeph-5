@@ -1,2 +1,8 @@
 .env
 .venv/
+
+# Local credential material
+.env*
+!.env.example
+*.key
+*-key.pem

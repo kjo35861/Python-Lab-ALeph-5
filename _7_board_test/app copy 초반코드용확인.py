@@ -168,7 +168,7 @@ def delete_post(id):
 import requests  # 상단에 이미 없다면 추가
 
 # ----------------- 공공 데이터 연동 설정 (부산테마여행) -----------------
-PUBLIC_API_KEY = "ALRX9GpugtvHxcIO/iPg1vXIQKi0E6Kk1ns4imt8BLTgdvSlH/AKv+A1GcGUQgzuzqM3Uv1ZGgpG5erOTDcYRQ=="
+PUBLIC_API_KEY = "REDACTEDRQ=="
 PUBLIC_API_URL = "http://apis.data.go.kr/6260000/RecommendedService/getRecommendedKr"
 
 # 1) 외부 공공 API 목록 데이터를 클라이언트에 전달하는 API 라우트 (100건)

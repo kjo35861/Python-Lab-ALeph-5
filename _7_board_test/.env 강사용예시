@@ -1,5 +1,5 @@
-LLM_API_KEY=sk-dummy-1234567890abcdef
-PUBLIC_API_KEY=ALRX9GpugtvHxcIO/iPg1vXIQKi0E6Kk1ns4imt8BLTgdvSlH/AKv+A1GcGUQgzuzqM3Uv1ZGgpG5erOTDcY
+LLM_API_KEY=
+PUBLIC_API_KEY=
 DATABASE_URL=mysql+pymysql://root:123456@localhost:3306/my_new_board_db
 # ─────────────────────────────────────────────────────────────
 # .env.example  —  이 파일을 복사해 `.env` 로 만든 뒤 각자 값을 채운다.
@@ -19,13 +19,10 @@ DATABASE_URL=mysql+pymysql://root:123456@localhost:3306/my_new_board_db
 # ── ② 로그인 토큰 서명 키 ──
 # 아무 긴 랜덤 문자열. 만드는 법:
 #   python -c "import secrets; print(secrets.token_urlsafe(32))"
-JWT_SECRET_KEY=FzThN4DM3UVaH260wRR44um4XMzzsE0bPsgm1i15USc
-
+JWT_SECRET_KEY=
 # ── ③ 보안 이벤트 REST 용 API 키 (n8n 과 공유) ──
 # 비어 있으면 POST /api/security/events 는 항상 401 (fail-closed)
-SECURITY_API_KEY=vivjXzholnhdQdYYqmM8mcECfd3vv_R36lugiTbis9s
-
-
+SECURITY_API_KEY=
 # ── ④ 거부(deny) 시 게시판에 '보안' 공지글 자동 등록 ──
 # 공용 게시판이라 기본 0 (켜면 학생 수만큼 글이 쌓임)
 AUTO_POST_ON_DENY=0

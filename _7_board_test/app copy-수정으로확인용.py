@@ -166,7 +166,7 @@ def delete_post(id):
 
 # ----------------- 부산 테마여행 공공 데이터 연동 엔드포인트 -----------------
 PUBLIC_API_KEY = (
-    'ALRX9GpugtvHxcIO/iPg1vXIQKi0E6Kk1ns4imt8BLTgdvSlH/AKv+A1GcGUQgzuzqM3Uv1ZGgpG5erOTDcYRQ=='
+    'REDACTEDRQ=='
 )
 PUBLIC_API_URL = (
     'http://apis.data.go.kr/6260000/RecommendedService/getRecommendedKr'
